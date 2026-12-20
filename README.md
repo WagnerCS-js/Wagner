@@ -1,3 +1,3 @@
 - 👋 Olá, Me chamo Wagner.
 - 👀 me interesso por programação no geral.
-- Já domino PHP, SQL, C, C#, JavaScript, Web.
+- Já domino PHP, SQL, C, C#, JavaScript, TypeScript, Web.
